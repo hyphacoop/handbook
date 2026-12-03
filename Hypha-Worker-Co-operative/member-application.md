@@ -3,13 +3,13 @@ In a worker co-operative, members are sometimes referred to as “member-owners�
 
 Hypha is incorporated as a non-share capital co-operative, which means that we do not have shares and so there is nothing tangible to “own” at Hypha, but being a member means sharing in the responsibility and ownership of the business itself even if you do not own a quantifiable portion of the company.
 
-Throughout your membership probationary period, you will likely get practice wearing multiple hats as you work in your practice area and contribute to an internal working group. Stepping into membership means adding a much bigger hat - it’s time to be an owner of the business.
+Throughout your probationary period, you will likely get practice wearing multiple hats as you work in your practice area and contribute to an internal working group. Stepping into membership means adding a much bigger hat - it’s time to be an owner of the business.
 
 ## Wearing different hats
 One of the challenges of moving from employment to membership is having to maintain two (or more) different relationships with the co-operative. 
 
 ### As an employee
-As an employee, you should be concerned about completing your work, growing in your career, and making sure that your compensation and benefits are appropriate for how much you contribute to the company. In non-co-op workplaces and in your membership probationary period, you are probably accustomed to operating like an employee and thinking about questions such as:
+As an employee, you should be concerned about completing your work, growing in your career, and making sure that your compensation and benefits are appropriate for how much you contribute to the company. In non-co-op workplaces and in your probationary period, you are probably accustomed to operating like an employee and thinking about questions such as:
 * Is my job clearly defined and am I being given the necessary resources to do it?
 * Am I being given opportunities to grow in my career?
 * Is my overall compensation package fair?
@@ -29,7 +29,7 @@ Members are also eligible to be elected onto Hypha’s Board of Directors, which
 
 ## Membership application process
 
-Would-be members must first complete a full year of work for the co-op during their membership probationary period. This time is intended to familiarize you with both the employment and membership possibility at Hypha. You will learn about the internal workings of the co-operative, see how decisions are made, and gradually increase your agency and contributions to Hypha.
+Would-be members must first complete a full year of work for the co-op during their probationary period. This time is intended to familiarize you with both the employment and membership possibility at Hypha. You will learn about the internal workings of the co-operative, see how decisions are made, and gradually increase your agency and contributions to Hypha.
 
 Once the probationary period is complete, you may apply for membership at any time. If you do not wish to apply for membership, you may be able to continue working for Hypha at the Board’s discretion, but this will be a decision made on a case-by-case basis. Worker co-operatives are meant to provide employment to members first, so Hypha will typically prioritize hiring people who intend to become members.
 
@@ -53,7 +53,7 @@ Applicants should feel free to reach out to members for support during the appli
 
 ### Intake information
 * What is your full name?
-* What date do you complete your probationary membership?
+* What date do you complete your probationary period?
 
 
 ### Questions

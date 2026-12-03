@@ -16,7 +16,7 @@ These templates are used to conduct core business activities. They are published
 
 | Template | Description |
 |:---------|:------------|
-| [Member Acknowledgement](https://link.hypha.coop/t-member-acknowledgement) | The acknowledgement signed by all members (including full and probationary members) |
+| [Member Acknowledgement](https://link.hypha.coop/t-member-acknowledgement) | The acknowledgement signed by all members and workers in their probationary period |
 
 ### Staff
 

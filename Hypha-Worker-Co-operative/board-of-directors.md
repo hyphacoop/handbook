@@ -2,7 +2,7 @@
 
 See the [Governance structure](governance-structure.md) page for information regarding the role of the board of directors.
 
-The current board includes three of our full members:
+The current board includes four of our members:
 
 - Andi _(term ending in 2027)_
 - Violet  _(term ending in 2027)_
