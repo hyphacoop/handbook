@@ -3,8 +3,8 @@
 ## Who it applies to
 Generally speaking, there are three groups of people involved with Hypha:
 
-- **Established member:** People who hold full membership in the co-op and are actively involved in the governance of Hypha. Generally able to act without support (but support is always nice).
-- **Member path:** People who work with the co-op with the intention to co-govern Hypha in the future. This can include new members who still need support, probationary members, and contractors or employees who are on the path to probationary membership.
+- **Established member:** People who are members of the co-op and are actively involved in the governance of Hypha. Generally able to act without support (but support is always nice).
+- **Member path:** People who work with the co-op with the intention to co-govern Hypha in the future. This can include new members who still need support, workers in their probationary period, and contractors or employees who are on the path to a probationary period.
 - **Non-member path:** People who work with us to fulfill project goals and with no intention to co-govern Hypha. This can be a contractor or an organization (dev shop).
 The peer feedback program applies to members and people on the member path.
 

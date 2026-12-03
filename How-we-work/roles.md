@@ -21,7 +21,7 @@ These roles occur within meetings or as-needed.
 * **Tasks:** Post content on existing platforms (Twitter, LinkedIn) behalf of other members and project teams, create accounts to squat namespace as needed.
 
 ### Chat Facilitor
-* **Eligibility:** Any full members in the co-op. Rotated every quarter, with a backup volunteer in case of illness or vacation.
+* **Eligibility:** Any member of the co-op. Rotated every quarter, with a backup volunteer in case of illness or vacation.
 * **Responsibilities:** Ensure that online chats stay effective, respectful, and on-topic. Initiate decision-making processes when needed.
 * **Tasks:** Read chat messages promptly in private-general and members-only. Recognize and respond to certain scenarios:
 
@@ -38,17 +38,17 @@ These roles occur within meetings or as-needed.
 ## Roles within working groups
 
 ### Finance Steward (role within Finance)
-* **Eligibility**: Full and probationary members in the Finance WG
+* **Eligibility**: Members and workers in their probationary period in the Finance WG
 * **Responsibilities**: Work in collaboration with the Finance WG to manage and execute on financial related tasks on behalf of Hypha
 * **Tasks**: AP/AR, monthly invoicing, financial reporting, coordination with the bookkeeper, paying contractors, payroll, coordinating employee expenses, etc.
 
 ### Payroll Coordinator (role within Finance)
-* **Eligibility**: Full and probationary members in the Finance WG
+* **Eligibility**: Members and workers in their probationary period in the Finance WG
 * **Responsibilities**: Ensuring payroll is submitted to Wagepoint before the processing deadline (8th or 9th) each month, and paid out on the 15th.
 * **Tasks**: Verifying LTD rates from Co-operators, entering accurate monthly hours and salary, and entering employee expenses quarterly.
 
 ### Key Holder (role within Finance)
-* **Eligibility:** Full members in the Finance WG
+* **Eligibility:** Members in the Finance WG
 * **Responsibilities:** Keep Hypha's cryptocurrency secure by safely managing our keys and making transactions on our behalf.
 	* Basic knowledge of the features and capabilities of their hardware device
 	* Clearly understand the security risks associated with a leaked key
@@ -56,7 +56,7 @@ These roles occur within meetings or as-needed.
 * **Tasks:** Create and sign on-chain transactions within 36 hours of a decision being made by Hypha membership. Keep mnemonic, backup mnemonic, and hardware device safe.
 
 ### Operations Coordinator (role within Operations)
- * **Eligibility**: Full and probationary members in the Finance WG
+ * **Eligibility**: Members and workers in their probationary period in the Finance WG
 * **Responsibilities**: Working with the Operations WG and the Finance WG to oversee, manage, and execute on both operational and financial tasks on behalf of Hypha.
 * **Tasks**: A full range of tasks related to finance, operations, HR, assisting with planning annual events (AGM, retreat), etc.
 
@@ -65,23 +65,23 @@ These roles occur within meetings or as-needed.
 Relational roles are part of helping incoming members develop in their path towards membership.
 
 ### Membership mentor
-* **Eligibility**: Full members
+* **Eligibility**: Members
 * **Responsibilities**: Ensure that assigned mentee understands and is prepared for the responsibilities of membership
 * **Tasks**: Regular check-in meetings with membership mentee, answering questions and supporting mentee’s growth towards membership
-* **Term**: One year (length of mentee’s probationary membership period)
+* **Term**: One year (length of mentee’s probationary period)
 
 ### Membership buddy
-* **Eligibility**: Probationary member
+* **Eligibility**: Workers in their probationary period
 * **Responsibilities:** Calibrate progress and provide peer support to a fellow membership-path person
 * **Tasks:** Regular check-in meetings with membership buddy for peer learning and support 
-* **Term**: Up to one year (length of mentee’s probationary membership period)
+* **Term**: Up to one year (length of mentee’s probationary period)
 
 
 ## Leadership roles
 
 **Growth Steward**
 
-* **Eligibility:** Full members, optimistically renewed yearly  
+* **Eligibility:** Members, optimistically renewed yearly  
 * **Responsibilities:**  
   * Develop organizational growth objectives and secure membership buy-in.  
   * Create strategic pathways for growth through new customer acquisition, increased retention, and revenue expansion.  
@@ -91,23 +91,23 @@ Relational roles are part of helping incoming members develop in their path towa
 
 **Solidarity Steward**
 
-* **Eligibility**: Full members, optimistically renewed yearly  
+* **Eligibility**: Members, optimistically renewed yearly  
 * **Responsibilities**: Direct all solidarity projects, acting as a hub. Align existing and future solidarity efforts with the solidarity definition, creating member happiness and an impact on the world.  
 * **Tasks**: Develop solidarity definition or theses, report to the board, stay within the solidarity budget, find new solidarity work. Ensure solidarity projects are well run and manage project leads.
 
 **Resource Steward** 
 
-* **Eligibility**: Full members  
+* **Eligibility**: Members  
 * **Responsibilities**: A strategic and operational role focused on aligning Hypha people, culture, and capital with our shared long-term vision. This role supports the Growth and Solidarity Stewards, ensuring they have the resources and people required to grow and maintain the cooperative. The Resource Steward balances the requirements of the Stability project teams against the needs of the new business projects undertaken in growth.  
 * **Tasks**: Maintain Hypha’s Resource Tracker to deliver an even distribution of resources across projects and domains. Meets regularly with the Growth and Solidarity Stewards to anticipate future resource needs and arrange to meet these. Assess whether current projects and internal capacities are aligned with core objectives. 
 
 ### Project lead
-* **Eligibility**: Full and probationary members 
+* **Eligibility**: Members and workers in their probationary period
 * **Responsibilities**: Oversees a particular client account and is accountable for its deliverables.
 * **Tasks**: Organize and support a project team in their work.
 
 ### Working group lead
-* **Eligibility**: Full or probationary member who is a consistent part of the working group
+* **Eligibility**: Member or worker in their probationary period who is a consistent part of the working group
 * **Responsibilities**: Oversee working group’s overall pace and direction, supporting other members in their work and priorities
 * **Tasks**: Regular working group meetings, monitoring org-wide kanban board for relevant tasks
 

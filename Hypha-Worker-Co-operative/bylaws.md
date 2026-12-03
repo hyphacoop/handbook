@@ -50,10 +50,10 @@ Bylaws adopted: June 13, 2020
     the approval of the board of directors.
 
   1. **Employment Requirements** – All permanent employees must be members of 
-     the Co-operative.[^4] A worker is a permanent employee if they have
-     been working for a probationary period of at least 1 year.
+     the Co-operative.[^4] An employee is a permanent employee if the employee has 
+     been employed for a probationary period of at least 1 year.
 
-     The probationary period commences from the first day of joining. Workers 
+     The probationary period commences from the first day of employment. Employees 
      who have less than 5 years of cumulative professional work experience may be 
      subject to additional probationary terms; this is at the discretion 
      of the board.
@@ -63,13 +63,13 @@ Bylaws adopted: June 13, 2020
      non-members or non-employees without the prior approval of
      two-thirds of the membership.[^5]
 
-  1. **Workers in probationary period** – Workers in their probationary period shall not have
-    the right to vote in the Co-operative. However, they
-    may be required by the board of directors to participate
-    in management activities.[^6]
+  1. **Workers in Probationary Period** – Workers in their probationary
+    period shall not have the right to vote in the Co-operative. However,
+    they may be required by the board of directors to participate in
+    management activities.[^6]
 
-    Once the worker in their probationary period has worked the required number of hours,
-    they are entitled to apply for membership in the Co-operative at any time.
+    Once a worker in their probationary period has worked the required number
+    of hours, they are entitled to apply for membership in the Co-operative at any time.
     If the worker does not wish to become a member in the Co-operative, they
     may decline to apply for membership and continue to work for the Co-operative
     as a non-member at the board’s discretion. If the worker declines to apply
@@ -81,7 +81,7 @@ Bylaws adopted: June 13, 2020
     the application:
     
     A. if the vote to accept is unanimous, a resolution is passed recommending to
-       the board of directors that the worker leave their probationary period
+       the board of directors that the worker be admitted as a member
        as soon as they meet all of the membership requirements as described in
        section 2.1; or
     B. if the vote to accept is not unanimous, the application is rejected.
@@ -569,7 +569,7 @@ They are not binding and have no legal weight.
 [^3]: This is equivalent to about two work days a week for a year. This is also about 15 hours a week, the minimum amount of work time required to be considered a "permanent full-time employee" by the [law](https://www.ontario.ca/laws/statute/90c35#BK174).
 [^4]: The law [requires](https://www.ontario.ca/laws/statute/90c35#BK174) 75%, we go further to ensure worker democracy.
 [^5]: This helps ensure labour contributors to the co-op are represented (by being members), and that labour is kept within the co-op by default.
-[^6]: This allows individuals in their probationary period to learn how to be a worker-member and do co-op governance, without affecting formal decisions until they have been accepted by members.
+[^6]: This allows workers in their probationary period to learn how to be a worker-member and do co-op governance, without affecting formal decisions until they have been accepted by members.
 [^7]: This provides a longer hand-off window than the typical two week deadline, to make transition time easier.
 [^8]: This section is mostly a restatement of [section 66](https://www.ontario.ca/laws/statute/90c35#BK82) in the law, with the addition of specific grounds for exclusion.
 [^9]: Required by [law](https://www.ontario.ca/laws/statute/90c35#BK112).

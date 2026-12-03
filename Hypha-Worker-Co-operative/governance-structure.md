@@ -6,7 +6,7 @@ This page outlines the relationship between the Board of Directors, Practice Lea
 
 ### Board of Directors
 
-The Board of Directors is a group of people that includes full members of the Co-operative and non-members who otherwise have no association with the Co-operative (87(3) in Co-operative Corporations Act). The non-members portion of the board is optional and is limited to 20% of the board.
+The Board of Directors is a group of people that includes members of the Co-operative and non-members who otherwise have no association with the Co-operative (87(3) in Co-operative Corporations Act). The non-members portion of the board is optional and is limited to 20% of the board.
 
 The recommended size of the board is four directors who are members of the co-op and optionally one external director.
 
@@ -40,7 +40,7 @@ A subset of the board are elected as officers. Officers are elected by and subje
   * Steward the books of account
 
 ### Members
-Members ultimately hold the highest level of governance power in the organization. Members, including individuals in their probationary period, may make policy proposals for the betterment of the Co-op. Members get a vote. If it touches membership changes or bylaws, then the board needs to sign off on those proposals. Existing members are responsible for accepting new members to the Co-operative, through voting and recommendation to the board, as defined in the bylaws. 
+Members ultimately hold the highest level of governance power in the organization. Members, as well as workers in their probationary period, may make policy proposals for the betterment of the Co-op. Only members get a vote. If it touches membership changes or bylaws, then the board needs to sign off on those proposals. Existing members are responsible for accepting new members to the Co-operative, through voting and recommendation to the board, as defined in the bylaws. 
 
 Technically all roles represented in this governance diagram are held by members, sometimes at the same time. Members need to think carefully about the differences between the mindset of a member acting in a governance capacity, a managment capacity, and a staff capacity.
 

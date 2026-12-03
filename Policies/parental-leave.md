@@ -44,8 +44,8 @@ Here are some examples of what a pay cycle might look like for employees at vari
    * Employees are entitled to 3 weeks’ worth of paid vacation based on their average work week throughout the year.
    * No, an employee on parental leave is still a full-time employee at their usual time commitment, so their vacation allotment is not impacted by parental leave.
 2. **Does an employee continue accruing labour patronage while on parental leave?**
-   * No. Labour patronage is calculated by “hours worked” as a member, and while a member is still employed full-time during parental leave, they are not working hours. This also means that a probationary member's probationary period would pause on the "hours worked" side but not on the "time passed" side.
-   * A person must complete \>800 hours of paid work for the co-op in the last 52 weeks AND have been an employee for at least 1 year to be eligible for full membership. Historically, the limiting factor on this is "time passed" because it's very easy to work 800 hours for the co-op; it usually takes 25 weeks to hit that number.
+   * No. Labour patronage is calculated by “hours worked” as a member, and while a member is still employed full-time during parental leave, they are not working hours. This also means that a worker's probationary period would pause on the "hours worked" side but not on the "time passed" side.
+   * A person must complete \>800 hours of paid work for the co-op in the last 52 weeks AND have been an employee for at least 1 year to be eligible for membership. Historically, the limiting factor on this is "time passed" because it's very easy to work 800 hours for the co-op; it usually takes 25 weeks to hit that number.
 3. **Does seniority pause while an employee is on parental leave?**
    * No, employee seniority does not pause. Hypha doesn’t use employee seniority for anything but we do track *membership* seniority, which also will not pause. This is consistent with a probationary period not pausing on the "time passed" side.
 4. **Can an employee break up months of parental leave (i.e., take 1 month of leave, work for 1 month, take 2 months of leave)?**

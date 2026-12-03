@@ -57,7 +57,7 @@ Salaries are reassessed at minimum annually, or more frequently, at maximum quar
 
 ### Seniority in organization
 
-**S0**: A new employee who is a probationary member, or foreign contractor who is specially approved to be a probationary member.
+**S0**: A new employee in their probationary period, or a foreign contractor who is specially approved for a probationary period.
 
 **S1**: A member who is in their first year of membership.
 
