@@ -17,6 +17,7 @@
 
 ## Policies 
    * [Accessibility](./Policies/accessibility.md)
+   * [AI Use](./Policies/ai-use.md)
    * [Code of Conduct](./Policies/coc.md)
    * [Conflict of Interest Principles](./Policies/conflict-of-interest.md)
    * [Conflict of Values Philosophy](./Policies/conflict-of-values.md)
