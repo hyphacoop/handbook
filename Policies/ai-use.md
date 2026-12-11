@@ -2,7 +2,7 @@
 
 ## Overview
 
-As a worker-owned cooperative, Hypha members have a range of opinions and tolerances toward the use of generative artificial intelligence (here after, AI) in our collective work. Therefore, this policy holds some contradictory sentiments in tension, allowing for this diversity of perspectives. For example, we acknowledge the harms[^1] that many AI companies have caused but we also use closed-source frontier models in our communications and code to ensure that we remain competitive within the domain of programming and engineering. We hope that open source and open weight models will meet our requirements in the near future. Hypha members espouse a contemplative approach to AI, and are committed to being thoughtful in how and why we use these tools. This policy sets out Hypha’s public commitment on the use of AI in the co-op’s communication and code.
+As a worker-owned cooperative, Hypha members have a range of opinions and tolerances toward the use of generative artificial intelligence (hereafter, AI) in our collective work. Therefore, this policy holds some contradictory sentiments in tension, allowing for this diversity of perspectives. For example, we acknowledge the harms[^1] that many AI companies have caused but we also use closed-source frontier models in our communications and code to ensure that we remain competitive within the domain of programming and engineering. We hope that open source and open weight models will meet our requirements in the near future. Hypha members espouse a contemplative approach to AI, and are committed to being thoughtful in how and why we use these tools. This policy sets out Hypha’s public commitment on the use of AI in the co-op’s communication and code.
 
 ## Guiding Principles
 
